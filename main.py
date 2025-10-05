@@ -21,19 +21,9 @@ from datetime import datetime
 def button_press(channel):
     if channel == button1_pin:
         print(f'Button 1 pressed! Refreshing..')
-        buildScreen("osrs")
+        buildScreen("")
 
-    if channel == button2_pin:
-        print('no use yet!')
-    
-    if channel == button3_pin:
-        print('Button 3 pressed! Clearing screen..')
-        buildScreen("clear")
-        print('Button 3 pressed, clearing screen.')
-    
-    if channel == button4_pin:
-        print('Button 4 pressed! This is the quit button, goodbye!')
-        quit()
+
         
 def buildScreen(screen):
 
@@ -42,23 +32,12 @@ def buildScreen(screen):
 	image = Image.new('1', (epd2in7.EPD_WIDTH, epd2in7.EPD_HEIGHT), 255)    # 255: clear the image with white
 	draw = ImageDraw.Draw(image)
 	font = ImageFont.truetype('/usr/share/fonts/truetype/freefont/FreeMonoBold.ttf', 18)
-	global totalLvl
-	global xpGained
-	global lvlGained
+
 	
 	
 	# Title
-	draw.text((2, 0), f'Ciwa - {totalLvl}/2277', font = font, fill = 0) #Title Text
-	
-	#data (Section 1)
-	draw.text((15, 25), "24 Hour Gains", font = font, fill = 0)
-	draw.line((0, 40, 180, 40), fill = 0)#horizontal bar under title text
-	
-	draw.text((50, 75), f"{str(xpGained)}", font = font, fill = 0)
-	draw.text((20, 100), "XP Acquired ", font = font, fill = 0)
-	
-	draw.text((85, 150), f"{lvlGained}", font = font, fill = 0)
-	draw.text((10, 175), "Levels Gained", font = font, fill = 0)       
+	draw.text((2, 0), f'testgpi', font = font, fill = 0) #Title Text
+      
   
         
 
