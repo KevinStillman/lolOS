@@ -11,19 +11,18 @@ import traceback
 
 def button_press(channel):
     if channel == button1_pin:
-        print(f'Button 1 pressed! Refreshing..')
-        buildScreen("osrs")
+        print(f'Button 1 pressed!')
+        buildScreen("1")
 
     if channel == button2_pin:
         print('no use yet!')
     
     if channel == button3_pin:
-        print('Button 3 pressed! Clearing screen..')
+        print('Button 3 pressed!')
         buildScreen("clear")
-        print('Button 3 pressed, clearing screen.')
     
     if channel == button4_pin:
-        print('Button 4 pressed! This is the quit button, goodbye!')
+        print('Button 4 pressed!')
         quit()
 
 
